@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: cfcli
+Label: cfcli
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: Crazyflie CLI tool repository
+Date: Sat, 23 May 2026 20:39:52 +0000
+Date: Sat, 23 May 2026 20:39:52 +0000
+MD5Sum:
+ 6b88d5fb30393dddb48703b11f91dc5e              221 Release
+ 9fefc324f5059b95dea1f7824010dfa6              693 main/binary-amd64/Packages
+ 449e7056fac09cfc629346f580db5073              501 main/binary-amd64/Packages.gz
+ d402a17ff10be3bc2532956b818e1fd5              657 main/binary-arm64/Packages
+ a2d7d69a69e912664e62985491602877              476 main/binary-arm64/Packages.gz
+SHA1:
+ ceab8114378b6134cf92f10002b74751a4042c50              221 Release
+ 5c8aa9f408ef4968a9cc7ec29ceb4cd29b399df2              693 main/binary-amd64/Packages
+ 4561a284d5133bfdeecf26b5dab02f8acfff89c8              501 main/binary-amd64/Packages.gz
+ 40ff03d05a90952c28507667aa782d6fcefd2bbc              657 main/binary-arm64/Packages
+ dd80178a8fadb1fd12df882385e89d9379fe0578              476 main/binary-arm64/Packages.gz
+SHA256:
+ abe3719a8c65e92f1ccf7d45f9093afb2af4160ed6799d98e1c721342208b477              221 Release
+ a98516c370c2bbbbf78cb9a364c69e833b1ee688b8021fc193e99b64c6664324              693 main/binary-amd64/Packages
+ 203559a6469849d3de3e71f7ef44e3abec5ec280d94ce6f8e8871b8c2b59bd68              501 main/binary-amd64/Packages.gz
+ 1cc8095cfc8664a3179cd1ed2232273c4fb980ce613e015434c99727b94a31e3              657 main/binary-arm64/Packages
+ bce36a225b212f055296a6c43ebcfade852770db8bb498b72f1834df049930ac              476 main/binary-arm64/Packages.gz
+SHA512:
+ 1f5048f8e7ad75bfcea50b95ea2999b8f78d63a78b6778af2ebd00a9f31e498fb619cd5178b8c3208720131572a44b647be0443d0259ca90469624ef66d3887c              221 Release
+ 915e31b5e59245e12116ebe579f6cb3fd83df73ba6058467c733df050bf060783f7520888ea75f2ed6f64ff126d8f642d0a2133eb133370a96865898801dae53              693 main/binary-amd64/Packages
+ 3dca21b0d413925ca21cd08c3ddc70fba535f8d13257a5b626ccd66a7590e35bcc41e48592027efe2dc07af8e961a82ac060fa9d293fcaba214730732d7944f6              501 main/binary-amd64/Packages.gz
+ 7206f90ef901c974266ac044d105fc239152dce72932d703952400c42ef55827ec80e19fe6b0ef14821c09ae697bca1e98808d63f0d8a6149296f574fd3c5e36              657 main/binary-arm64/Packages
+ 5285f9b93a4c3008eb51b1739c97cf464590b855c5a34c4a5d5e4a39103a98a5e8198a5cd666467988cf7a2f16658dae510ffd210da3261565fbf6268db5a269              476 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEBGkXc3Wiw+KspAdk3uGXnWraUa8FAmoSEJgACgkQ3uGXnWra
+Ua+qaRAA0DxYHqyj5QD7z4nYh1dWapSGIg//BPUTYoitMLgiQ9PCmfieeUOeBgJz
+Vf6qw4EF26aj3tpICWCnvjwlKRQXq0CIIV6MoQyEExh5OsckYJ6s762D2CAL93kx
+Ge2DN4GsmNMaNf7FxBrtYJYU26VswwYolWqehjDW6P1kIr/TPVyeN2U90Vo6vw9Q
+f2DGEgOn83I97zcosSFoIvFI4rSGzbYJwRVQSrPVixFABxwxWEx5kleEL43vRoEx
+DzE4YmEpjOShtERIk0UbKL8gZZwxeaLGp1jij+sPkvwdTPe30T+oOKdDa0OTAQ7S
+MpM28Guw2PRgL4wRXayvNdWtMzk0lXJXqMJ+6vFcovYIDr94ToUO4x+IEgxxeYr5
+9J90BDZsrc9zQdyQzVcX7R+4p2oES1G9muvcdGizn1kwGOFZyL6IDFKVADFd3M9i
+NW8x5VN3Gqy4doMaN+Ztv0jMzwoshDnpXX/b8AiTZm1rUqKOWUjTd+ja8ZoV1PMw
+OYtBZAQbVch/HMrcWoRnUj1AjJmsvnzlhBCCZqiZhwFdwPVxKsARv6WXlDXLUCNo
+CKV7Mcn4/oLBiwbXbMJudUPTKRvP2v5kLzaa5Yy1W7KlCBcq7Ad4Na1v9IF8qXkW
+fFseWxZ2aUo0HDIBEkEPeo4G3CiO7Fklc2GMJtvyZD5XFqVYFcU=
+=+8rH
+-----END PGP SIGNATURE-----

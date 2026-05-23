@@ -1,0 +1,20 @@
+Package: cfcli
+Version: 0.10.2-1
+Architecture: arm64
+Maintainer: Marcus Eliasson <marcus@bitcraze.io>
+Installed-Size: 26527
+Depends: curl, gnupg
+Filename: pool/main/cfcli_0.10.2-1_arm64.deb
+Size: 5723480
+MD5sum: 16d1787f210b00c106b77661b39a2fe2
+SHA1: 1d0465ee0fec25998a24c1fa917e4f80fe146673
+SHA256: 8b34bbeb1e2d25ca88f85d5c207b3dd4e148cd81b2ea643785483c21995509cd
+Section: utils
+Priority: optional
+Homepage: https://github.com/evoggy/cfcli
+Description: Crazyflie command-line client
+ A command-line interface tool for managing and interacting with Crazyflie
+ drones.
+ Provides logging, parameter control, memory operations, and bootloader
+ functionality.
+
